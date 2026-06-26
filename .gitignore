@@ -29,9 +29,6 @@ artifacts/model/runs/
 artifacts/metrics/runs/
 artifacts/metrics/rerank_examples/
 
-# Generated conversion outputs
-processed_data/*.jsonl
-
 # OS/editor noise
 .DS_Store
 Thumbs.db
