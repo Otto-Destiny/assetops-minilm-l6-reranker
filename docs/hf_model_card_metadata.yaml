@@ -1,0 +1,42 @@
+model_name: ASTRIS MiniLM-L6 AssetOps Reranker
+repo_id: DestinyOtto/astris-minilm-l6-assetops-reranker
+model_url: https://huggingface.co/DestinyOtto/astris-minilm-l6-assetops-reranker
+language:
+  - en
+license: apache-2.0
+base_model: cross-encoder/ms-marco-MiniLM-L6-v2
+library_name: transformers
+pipeline_tag: text-classification
+datasets:
+  - ibm-research/AssetOpsBench
+tags:
+  - reranker
+  - cross-encoder
+  - predictive-maintenance
+  - industrial-ai
+  - manufacturing
+  - asset-operations
+  - assetopsbench
+metrics:
+  - accuracy
+  - f1
+  - mrr
+  - ndcg
+task: Cross-encoder evidence reranking for industrial maintenance retrieval
+results:
+  mcq:
+    test_groups: 829
+    top1_accuracy:
+      raw_base: 0.35102533172496986
+      fine_tuned: 0.7973462002412546
+    exact_match_at_k:
+      raw_base: 0.15319662243667068
+      fine_tuned: 0.6755126658624849
+    ndcg_at_k:
+      raw_base: 0.34635883224083786
+      fine_tuned: 0.7716804530785286
+  workflow:
+    test_groups: 31
+    top1_accuracy:
+      raw_base: 0.967741935483871
+      fine_tuned: 1.0

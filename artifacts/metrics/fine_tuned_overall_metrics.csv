@@ -1,0 +1,3 @@
+model_stage,kind,top1_accuracy,exact_match_at_k,precision_at_k,recall_at_k,f1_at_k,mrr,ndcg_at_k
+fine_tuned_mcq_test,mcq,0.7973462002412546,0.6755126658624849,0.7641737032569361,0.7641737032569361,0.7641737032569361,0.8787696019300362,0.7716804530785286
+fine_tuned_workflow_test,workflow,1.0,1.0,1.0,1.0,1.0,1.0,1.0

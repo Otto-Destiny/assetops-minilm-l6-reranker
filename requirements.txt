@@ -1,0 +1,11 @@
+torch
+transformers
+datasets
+accelerate
+safetensors
+huggingface_hub
+hf_xet
+numpy
+pandas
+scikit-learn
+tqdm

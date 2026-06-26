@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320" role="img" aria-labelledby="title desc">
+  <title id="title">MCQ Exact Match at K: raw base versus fine-tuned reranker</title>
+  <desc id="desc">Bar chart comparing raw base exact match at k of 15.32 percent with fine-tuned exact match at k of 67.55 percent.</desc>
+  <rect width="760" height="320" fill="#ffffff"/>
+  <text x="36" y="42" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#111827">MCQ Exact Match@k</text>
+  <text x="36" y="69" font-family="Arial, sans-serif" font-size="14" fill="#4b5563">All correct options recovered in the top-k ranked candidates</text>
+  <line x1="118" y1="252" x2="704" y2="252" stroke="#111827" stroke-width="1.5"/>
+  <line x1="118" y1="96" x2="118" y2="252" stroke="#111827" stroke-width="1.5"/>
+  <line x1="118" y1="213" x2="704" y2="213" stroke="#e5e7eb"/>
+  <line x1="118" y1="174" x2="704" y2="174" stroke="#e5e7eb"/>
+  <line x1="118" y1="135" x2="704" y2="135" stroke="#e5e7eb"/>
+  <line x1="118" y1="96" x2="704" y2="96" stroke="#e5e7eb"/>
+  <text x="68" y="257" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">0%</text>
+  <text x="61" y="218" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">25%</text>
+  <text x="61" y="179" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">50%</text>
+  <text x="61" y="140" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">75%</text>
+  <text x="54" y="101" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">100%</text>
+  <rect x="210" y="228.1" width="130" height="23.9" rx="4" fill="#64748b"/>
+  <rect x="470" y="146.6" width="130" height="105.4" rx="4" fill="#16a34a"/>
+  <text x="275" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#334155">15.32%</text>
+  <text x="535" y="139" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#15803d">67.55%</text>
+  <text x="275" y="281" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#111827">Raw base</text>
+  <text x="535" y="281" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#111827">Fine-tuned</text>
+  <text x="535" y="307" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#15803d">+52.23 points</text>
+</svg>

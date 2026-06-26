@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320" role="img" aria-labelledby="title desc">
+  <title id="title">MCQ nDCG at K: raw base versus fine-tuned reranker</title>
+  <desc id="desc">Bar chart comparing raw base nDCG at k of 0.3464 with fine-tuned nDCG at k of 0.7717.</desc>
+  <rect width="760" height="320" fill="#ffffff"/>
+  <text x="36" y="42" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#111827">MCQ nDCG@k</text>
+  <text x="36" y="69" font-family="Arial, sans-serif" font-size="14" fill="#4b5563">Ranking quality with higher reward for correct evidence near the top</text>
+  <line x1="118" y1="252" x2="704" y2="252" stroke="#111827" stroke-width="1.5"/>
+  <line x1="118" y1="96" x2="118" y2="252" stroke="#111827" stroke-width="1.5"/>
+  <line x1="118" y1="213" x2="704" y2="213" stroke="#e5e7eb"/>
+  <line x1="118" y1="174" x2="704" y2="174" stroke="#e5e7eb"/>
+  <line x1="118" y1="135" x2="704" y2="135" stroke="#e5e7eb"/>
+  <line x1="118" y1="96" x2="704" y2="96" stroke="#e5e7eb"/>
+  <text x="68" y="257" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">0.00</text>
+  <text x="61" y="218" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">0.25</text>
+  <text x="61" y="179" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">0.50</text>
+  <text x="61" y="140" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">0.75</text>
+  <text x="61" y="101" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">1.00</text>
+  <rect x="210" y="198.0" width="130" height="54.0" rx="4" fill="#64748b"/>
+  <rect x="470" y="131.6" width="130" height="120.4" rx="4" fill="#7c3aed"/>
+  <text x="275" y="191" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#334155">0.3464</text>
+  <text x="535" y="124" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#6d28d9">0.7717</text>
+  <text x="275" y="281" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#111827">Raw base</text>
+  <text x="535" y="281" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#111827">Fine-tuned</text>
+  <text x="535" y="307" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#6d28d9">+0.4253</text>
+</svg>
